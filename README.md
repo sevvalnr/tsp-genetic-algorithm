@@ -45,7 +45,7 @@ python src/main.py
 ## Example Result
 - **Test**: 4 cities
 - **Best Distance**: 253.01
-- **Status**: ✅ Optimal solution found
+- **Status**: Optimal solution found
 
 ---
 
@@ -79,4 +79,4 @@ python src/main.py
 ##  Örnek Sonuç
 - **Test**: 4 şehir
 - **En İyi Mesafe**: 253.01  
-- **Durum**: ✅ Optimal çözüm bulundu
+- **Durum**: Optimal çözüm bulundu
